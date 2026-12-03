@@ -21,7 +21,7 @@ npm install
 npm test
 ```
 
-## ESLint
+## Lint (oxlint)
 ```
 npm run lint
 ```

@@ -1,7 +1,7 @@
 {
   "name": "@next2d/framework",
   "description": "Next2D Framework is designed according to the principles of clean architecture, domain-driven development, test-driven development, and MVVM, with an emphasis on flexibility, scalability, and maintainability, and a design methodology that keeps each layer loosely coupled.",
-  "version": "4.1.0",
+  "version": "4.1.1",
   "homepage": "https://next2d.app",
   "bugs": "https://github.com/Next2D/Framework/issues/new",
   "author": "Toshiyuki Ienaga <ienaga@next2d.app> (https://github.com/ienaga/)",
@@ -20,7 +20,7 @@
     "Next2D Framework"
   ],
   "scripts": {
-    "lint": "eslint src/**/*.ts",
+    "lint": "oxlint --type-aware src",
     "clean": "node ./scripts/clean.js",
     "create:package": "node ./scripts/create.js",
     "release": "node ./scripts/version.js && tsc && node ./scripts/publish.js",
@@ -31,21 +31,16 @@
     "url": "git+https://github.com/Next2D/Framework.git"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.7",
-    "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.73.0",
-    "@typescript-eslint/parser": "^8.73.0",
-    "@typescript/native": "npm:typescript@^7.0.2",
-    "@vitest/coverage-v8": "^5.1.1",
-    "@vitest/web-worker": "^5.1.1",
-    "eslint": "^10.15.0",
-    "eslint-plugin-unused-imports": "^4.4.1",
-    "globals": "^17.14.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/web-worker": "^5.1.2",
     "jsdom": "^31.0.1",
-    "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
     "vitest-webgl-canvas-mock": "^1.1.0"
   },
   "peerDependencies": {

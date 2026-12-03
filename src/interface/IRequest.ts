@@ -16,59 +16,59 @@ export interface IRequest {
      * @description リクエストタイプ
      *              Request type
      */
-    type: IRequestType;
+    "type": IRequestType;
 
     /**
      * @description リクエストパス
      *              Request path
      */
-    path?: string;
+    "path"?: string;
 
     /**
      * @description レスポンスのキャッシュキー名
      *              Cache key name for response
      */
-    name?: string;
+    "name"?: string;
 
     /**
      * @description キャッシュの有効/無効
      *              Enable/disable cache
      */
-    cache?: boolean;
+    "cache"?: boolean;
 
     /**
      * @description レスポンス取得後のコールバッククラス名
      *              Callback class name after response
      */
-    callback?: string | string[];
+    "callback"?: string | string[];
 
     /**
      * @description カスタムリクエスト用クラス名
      *              Class name for custom request
      */
-    class?: string;
+    "class"?: string;
 
     /**
      * @description カスタムリクエストのアクセス方法 (static/instance)
      *              Access method for custom request
      */
-    access?: IAccessType;
+    "access"?: IAccessType;
 
     /**
      * @description カスタムリクエストで呼び出すメソッド名
      *              Method name to call for custom request
      */
-    method?: IHttpMethod | string;
+    "method"?: IHttpMethod | string;
 
     /**
      * @description リクエストヘッダー
      *              Request headers
      */
-    headers?: HeadersInit;
+    "headers"?: HeadersInit;
 
     /**
      * @description リクエストボディ
      *              Request body
      */
-    body?: BodyInit | Record<string, unknown>;
+    "body"?: BodyInit | Record<string, unknown>;
 }

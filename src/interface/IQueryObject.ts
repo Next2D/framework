@@ -1,4 +1,4 @@
 export interface IQueryObject {
-    name: string;
-    queryString: string;
+    "name": string;
+    "queryString": string;
 }

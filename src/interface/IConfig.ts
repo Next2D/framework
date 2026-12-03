@@ -17,43 +17,43 @@ export interface IConfig extends IBaseConfig {
      * @description プラットフォーム識別子
      *              Platform identifier
      */
-    platform: string;
+    "platform": string;
 
     /**
      * @description ステージ設定
      *              Stage configuration
      */
-    stage: IStage;
+    "stage": IStage;
 
     /**
      * @description SPAモードの有効/無効
      *              Enable/disable SPA mode
      */
-    spa: boolean;
+    "spa": boolean;
 
     /**
      * @description デフォルトのトップページ
      *              Default top page
      */
-    defaultTop?: string;
+    "defaultTop"?: string;
 
     /**
      * @description 画面遷移時のコールバック設定
      *              Callback configuration for view transitions
      */
-    gotoView?: IGotoView;
+    "gotoView"?: IGotoView;
 
     /**
      * @description ルーティング設定
      *              Routing configuration
      */
-    routing?: Record<string, IRouting>;
+    "routing"?: Record<string, IRouting>;
 
     /**
      * @description ローディング設定
      *              Loading configuration
      */
-    loading?: {
-        callback: string;
+    "loading"?: {
+        "callback": string;
     };
 }
